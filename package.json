@@ -1,0 +1,29 @@
+{
+  "name": "@udayreddy13/retry-kit",
+  "version": "0.1.0",
+  "description": "Bounded exponential backoff and cancellable async retries for Node.js",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/udayreddy13/testingnpm.git"
+  },
+  "keywords": [
+    "retry",
+    "backoff",
+    "abortsignal",
+    "resilience"
+  ]
+}
